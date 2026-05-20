@@ -1,4 +1,4 @@
-Bob Smith
-Zarah Smith
-Steve Smith
-Anna Smith
+Bob Smith - M - 38
+Zarah Smith - F - 25
+Steve Smith - F - 49
+Anna Smith - M -20
