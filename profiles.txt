@@ -1,7 +1,12 @@
 Bob Smith - M - 38
 Zarah Smith - F - 25
 Steve Smith - F - 49
+<<<<<<< HEAD
 Anna Smith - M -20
 Bruce Wayne - M - 40
 Aquaman - M - 40
 Peter Parker - M -18
+=======
+Anna Smith - M - 20
+Kevin Belgard - M - 29
+>>>>>>> login
